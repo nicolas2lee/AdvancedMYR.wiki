@@ -5,7 +5,7 @@ Rails server
 * [(How to kill rails process) rails server prot in use problem](http://stackoverflow.com/questions/9605430/thin-web-server-start-tcp-server-no-acceptor-runtimeerror-after-git-branch)
 
 Rails testing reference
-* [Rails testing helper chinese](http://guides.ruby-china.org/testing.html)
+* [Rails testing helper Chinese](http://guides.ruby-china.org/testing.html)
 * [Rails testing helper English](http://guides.rubyonrails.org/testing.html)
 
 Handle of Database
