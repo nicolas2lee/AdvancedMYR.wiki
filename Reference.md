@@ -3,6 +3,7 @@ Network configuration
 
 Rails server
 * [(How to kill rails process) rails server prot in use problem](http://stackoverflow.com/questions/9605430/thin-web-server-start-tcp-server-no-acceptor-runtimeerror-after-git-branch)
+*[How to run server automatically tmux/screen](http://askubuntu.com/questions/8653/how-to-keep-processes-running-after-ending-ssh-session)
 
 Rails testing reference
 * [Rails testing helper Chinese](http://guides.ruby-china.org/testing.html)
